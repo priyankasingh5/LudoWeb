@@ -1,0 +1,191 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Ludo Pieces</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background-color: #f0f0f0;
+    }
+
+    .board {
+      display: grid;
+      grid-template-columns: repeat(5, 60px);
+      grid-template-rows: repeat(5, 60px);
+      gap: 5px;
+    }
+
+    .cell {
+      width: 60px;
+      height: 60px;
+      background-color: white;
+      border: 1px solid #999;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      position: relative;
+    }
+
+    .piece {
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      position: absolute;
+    }
+
+    .red { background-color: red; }
+    .green { background-color: green; }
+    .blue { background-color: blue; }
+    .yellow { background-color: yellow; }
+  </style>
+</head>
+<body>
+
+<div class="board" id="board"></div>
+
+<script>
+  const board = document.getElementById('board');
+
+  // Create board cells
+  for (let i = 0; i < 25; i++) {
+    const cell = document.createElement('div');
+    cell.className = 'cell';
+    cell.dataset.index = i;
+    board.appendChild(cell);
+  }
+
+  // Create Ludo pieces
+  const pieces = [
+    { color: 'red', position: 0 },
+    { color: 'green', position: 6 },
+    { color: 'blue', position: 12 },
+    { color: 'yellow', position: 18 }
+  ];
+
+  function placePieces() {
+    // Remove existing pieces
+    document.querySelectorAll('.piece').forEach(p => p.remove());
+
+    pieces.forEach(p => {
+      const cell = board.children[p.position];
+      const piece = document.createElement('div');
+      piece.className = `piece ${p.color}`;
+      cell.appendChild(piece);
+    });
+  }
+
+  // Move each piece forward by 1 every second (for demo)
+  setInterval(() => {
+    pieces.forEach(p => {
+      p.position = (p.position + 1) % 25;
+    });
+    placePieces();
+  }, 1000);
+
+  placePieces();
+</script>
+
+</body>
+</html>-->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Ludo Pieces</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background-color: #f0f0f0;
+    }
+
+    .board {
+      display: grid;
+      grid-template-columns: repeat(5, 60px);
+      grid-template-rows: repeat(5, 60px);
+      gap: 5px;
+    }
+
+    .cell {
+      width: 60px;
+      height: 60px;
+      background-color: white;
+      border: 1px solid #999;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      position: relative;
+    }
+
+    .piece {
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      position: absolute;
+    }
+
+    .red { background-color: red; }
+    .green { background-color: green; }
+    .blue { background-color: blue; }
+    .yellow { background-color: yellow; }
+  </style>
+</head>
+<body>
+
+<div class="board" id="board"></div>
+
+<script>
+  const board = document.getElementById('board');
+
+  // Create board cells
+  for (let i = 0; i < 25; i++) {
+    const cell = document.createElement('div');
+    cell.className = 'cell';
+    cell.dataset.index = i;
+    board.appendChild(cell);
+  }
+
+  // Create Ludo pieces
+  const pieces = [
+    { color: 'red', position: 0 },
+    { color: 'green', position: 6 },
+    { color: 'blue', position: 12 },
+    { color: 'yellow', position: 18 }
+  ];
+
+  function placePieces() {
+    // Remove existing pieces
+    document.querySelectorAll('.piece').forEach(p => p.remove());
+
+    pieces.forEach(p => {
+      const cell = board.children[p.position];
+      const piece = document.createElement('div');
+      piece.className = `piece ${p.color}`;
+      cell.appendChild(piece);
+    });
+  }
+
+  // Move each piece forward by 1 every second (for demo)
+  setInterval(() => {
+    pieces.forEach(p => {
+      p.position = (p.position + 1) % 25;
+    });
+    placePieces();
+  }, 1000);
+
+  placePieces();
+</script>
+
+</body>
+</html>
+

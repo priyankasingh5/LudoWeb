@@ -1,0 +1,759 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Spartan',sans-serif;
+}
+
+/* header  */
+#img1{
+    width: 120px;
+    height: 100px;
+  
+}
+
+#header{
+    width: 100%;
+    height: 100px;
+   box-shadow: 0 5px 15px  rgba(0, 0, 0, 0.252) ;
+   display: flex;
+   align-items: center;
+   justify-content: space-between;
+   padding-left: 40px;
+   background-color: white;
+   position: fixed;
+  
+  
+   
+   
+
+}
+.fackheader{
+    width: 100%;
+    height: 100px;
+    background-color:white ;
+
+}
+
+#list{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-right: 80px;
+
+}
+
+#list li{
+    list-style: none;
+    padding:0 30px;
+   
+}
+
+#list li a{
+    text-decoration: none;
+    color:darkred ;
+    font-size: 20px;
+    font-weight: 540;
+    transition: 0.3s ease;
+    font-weight: 600;
+
+}
+
+#list li a:hover,
+#list li a.active{
+    color:#05b6aa;
+    text-decoration: underline;
+   
+}
+
+/* hero */
+
+#hero{
+    background-image: url("hero.jpg");
+    height: 100vh;
+    width: 100%;
+    background-position: top 25% right 50%;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    padding: 0 80px;
+    
+   
+}
+
+
+h4{
+    margin-bottom: 13px;
+    font-size: 25px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+}
+
+h2{
+    margin-bottom: 12px;
+    font-size: 35px;
+    
+}
+
+h1{
+    margin-bottom: 25px;
+    font-size: 45px;
+    color: darkred
+
+}
+
+p{
+    margin-bottom: 25px;
+    font-size: 19px;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 600;
+
+}
+
+#button1{
+    border: none;
+    font-size: 18px;
+    padding: 10px;
+    border-radius: 10px;
+    color: darkred;
+    background-color: #05b6aa;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    cursor: pointer;
+      
+}
+
+#button1:hover{
+    background-color: darkred;
+    color: #05b6aa;
+    box-shadow: 0 0 10px darkred;
+    transition: 0.3s ease-in-out;
+}
+
+
+.box1{
+   margin: 50px;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   flex-direction: column;
+    height: 280px;
+    width: 240px;
+    border: 1px solid #cce7d0;
+    border-radius: 7px;
+    box-shadow: 0 0  10px black;
+
+}
+#img2{
+    padding: 10px;
+    border-radius: 20px;
+}
+
+.box1 h6{
+    padding: 9px 8px 6px 8px;
+    margin-top: 12px;
+    font-size: 14px;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    background-color: #f3c0cb;
+    color: darkred;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.box1:hover{
+    box-shadow: 0  0 20px black;
+    transition: 0.3s ease-in-out;
+}
+
+.box1 h6:hover{
+    background-color: darkred;
+    color:#f3c0cb ;
+    box-shadow: 0 0 10px darkred;
+    transition: 0.3s ease-in-out;
+
+}
+
+#feature{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+
+/* products */
+
+
+#product1{
+    text-align: center;
+}
+
+.container1{
+    height: 410px;
+    width: 280px;
+  
+    padding-top: 15px;
+    margin-left: 50px;
+    margin-top: 40px;
+    border-radius: 20px;
+    cursor: pointer;
+    box-shadow: 0 0  10px black;
+    transition: 0.2s ease;
+   
+ 
+    
+}
+
+.container1:hover{
+    box-shadow: 0 0 20px black;
+    transition: 0.3s ease-in-out;
+
+}
+
+#img3{
+    width: 85%;
+    border-radius: 20px;
+}
+
+.des{
+    padding-top: 20px;
+    padding-left: 30px;
+    text-align: start;
+    
+}
+
+.des span{
+    color: darkred;
+    font-size: 17px;
+}
+
+.des h5{
+    padding-top: 5px;
+    font-size: 17px;
+    color: #f53b63;
+}
+
+.star{
+    padding-top: 5px;
+    font-size: 13px;
+    color: rgb(247, 179, 8);
+
+}
+
+#rupees{
+    padding-top: 8px;
+    font-size: 18px;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #05b6aa;
+}
+
+#cart{
+    color: darkred;
+    font-size: 25px;
+   
+
+}
+
+#cart:hover{
+    color: #05b6aa;
+    
+}
+
+#f{
+    color: darkred;
+
+
+}
+
+#summer{
+   
+    color: #05b6aa;
+}
+
+.my1{
+    
+    height: 50px;
+    width: 260px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding-left: 30px;
+}
+
+.container{
+    display: flex;
+   
+    justify-content:space-evenly;
+    flex-wrap: wrap;
+    padding-right: 50px;
+
+}
+
+#banner{
+   margin-top: 90px;
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+   justify-content: center;
+  background-image: url("https://img.freepik.com/premium-photo/colorful-kids-fashion-website-design-fun-trendy-styles-little-ones-perfect-online_1047722-7658.jpg?size=626&ext=jpg&uid=R163378417&ga=GA1.1.509813331.1719383552&semt=ais_hybrid");
+  width: 100%;
+  height: 240px;
+  background-size:cover;
+  background-position: center;
+  margin-bottom: 30px;
+ 
+}
+
+#banner h4{
+    color: #05b6aa;
+}
+
+#banner h2{
+    color: #05b6aa;
+    padding-top: 10px;
+}
+
+#banner span{
+    color: darkred;
+}
+
+#banner button{
+    margin-top: 10px;
+    padding: 10px;
+    font-size: 18px;
+
+    border: none;
+    border-radius: 10px;
+    color: darkred;
+    background-color: #05b6aa;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    cursor: pointer;
+    transition: 0.3s ease-in-out;
+
+}
+#banner button:hover{
+    background-color: darkred;
+    color: #05b6aa;
+    box-shadow: 0 0 10px darkred;
+   
+    
+}
+
+.banner1Box1{
+    background-image: url("https://img.freepik.com/premium-photo/shopping-cart-bags-yellow-background_118124-347431.jpg?size=626&ext=jpg&ga=GA1.1.509813331.1719383552&semt=ais_hybrid");
+    background-size: cover;
+    width: 720px;
+    height: 400px;
+    margin: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    box-shadow: 0 0 10px black;
+}
+
+.banner1Box2{
+    background-image: url("https://t4.ftcdn.net/jpg/03/15/38/57/240_F_315385724_3QRjAZAsJS8KjOwj6sFu1qDY6ZE8eDPY.jpg");
+    background-size: cover;
+    width: 720px;
+    height: 400px;
+    margin: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    align-items: flex-start;
+    padding-left: 50px;
+    box-shadow: 0 0 10px black;
+
+}
+#banner1{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    
+}
+.banner1Box1 h4{
+    color: #02776f;
+    font-size: 30px;
+    
+    
+
+}
+
+.banner1Box1 span{
+    color: #02776f;
+    
+    font-size: 23px;
+    font-family:cursive;
+    padding-bottom: 30px;
+       
+}
+
+.banner1Box1 h2{
+    color: darkred;
+}
+
+.banner1Box1 button{
+    padding: 10px;
+    font-size: 20px;
+    border: none;
+    border-radius: 10px;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    
+    color: darkred;
+    background-color: transparent;
+    transition: 0.3s ease-out;
+    border: 2px solid darkred;
+    cursor: pointer;
+
+}
+
+.banner1Box1:hover{
+    background-color: darkred;
+    color: #05b6aa;
+    box-shadow: 0 0 20px black;
+    cursor: pointer;
+   
+    
+}
+.banner1Box1:hover button{
+    background-color: darkred;
+    color: #05b6aa;
+    box-shadow: 0 0 10px darkred;
+   
+    
+}
+
+.banner1Box2 h4{
+    color: #02776f;
+    font-size: 30px;
+    
+    
+
+}
+
+.banner1Box2 span{
+    color: #02776f;
+    
+    font-size: 23px;
+    font-family:cursive;
+    padding-bottom: 30px;
+       
+}
+
+.banner1Box2 h2{
+    color: darkred;
+}
+
+.banner1Box2 button{
+    padding: 10px;
+    font-size: 20px;
+    border: none;
+    border-radius: 10px;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    
+    color: darkred;
+    background-color: transparent;
+    transition: 0.3s ease-out;
+    border: 2px solid darkred;
+    cursor: pointer;
+
+
+}
+
+.banner1Box2:hover{
+    background-color: darkred;
+    color: #05b6aa;
+    box-shadow: 0 0 20px black;
+    cursor: pointer;
+   
+    
+}
+.banner1Box2:hover button{
+    background-color: darkred;
+    color: #05b6aa;
+    box-shadow: 0 0 10px darkred;
+   
+    
+}
+
+/* banner2 box1 */
+
+.banner2box1{
+    background-image: url("https://tse1.mm.bing.net/th?id=OIP.Gz5gRuhmNJYndeBnY5m3MAHaEc&pid=Api&P=0&h=180");
+    background-size: contain;
+    width: 410px;
+    height: 290px;
+    margin-top: 20px;
+    align-items: flex-start;
+    display: flex;
+    
+    justify-content: center;
+    flex-direction: column;
+    
+    padding-left: 50px;
+    box-shadow: 0 0 10px black;
+}
+
+.banner2box1 h2 {
+
+color: darkred;
+font-family:cursive;
+
+}
+
+.banner2box1 h3{
+    color:#05b6aa;
+    font-size: 21px;
+    font-family:cursive;
+
+}
+
+#banner2{
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    cursor: pointer;
+}
+
+/* banner2 box2 */
+
+.banner2box2{
+    background-image: url("https://img.freepik.com/free-photo/woman-with-coffee-shopping-bags-looking-camera_23-2148316439.jpg?size=626&ext=jpg&ga=GA1.1.509813331.1719383552&semt=ais_hybrid");
+    background-size: cover;
+    width: 410px;
+    height: 290px;
+    margin-top: 20px;
+    align-items: flex-start;
+    display: flex;
+    
+    justify-content: center;
+    flex-direction: column;
+    
+    padding-left: 50px;
+    box-shadow: 0 0 10px black;
+}
+
+.banner2box2 h2 {
+
+color:deepskyblue;
+font-family:cursive;
+
+}
+
+.banner2box2 h3{
+    color:darkred;
+    font-size: 21px;
+    font-family:cursive;
+
+}
+
+/* banner2 box3 */
+
+.banner2box3{
+    background-image: url("https://tse3.mm.bing.net/th?id=OIP.ikHjjaIVYrKNNHaYPdFvFwHaEK&pid=Api&P=0&h=180");
+    background-size: contain;
+    width: 410px;
+    height: 290px;
+    margin-top: 20px;
+    align-items: flex-start;
+    display: flex;
+    
+    justify-content: center;
+    flex-direction: column;
+    
+    padding-left: 50px;
+    box-shadow: 0 0 10px black;
+}
+
+.banner2box3 h2 {
+
+color: darkred;
+font-family:cursive;
+
+}
+
+.banner2box3 h3{
+    color:#05b6aa;
+    font-size: 21px;
+    font-family:cursive;
+
+}
+
+.banner2box1:hover{
+    box-shadow: 0 0 20px black;
+
+}
+
+.banner2box2:hover{
+    box-shadow: 0 0 20px black;
+
+}
+.banner2box3:hover{
+    box-shadow: 0 0 20px black;
+
+}
+
+/* sign up box */
+
+#sign{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    background-color: rgb(0, 0, 54);
+    margin-top: 60px;
+    width: 100%;
+    height: 170px;
+    box-shadow: 0  0 10px  rgb(0, 0, 54);
+}
+
+.signText h4{
+    font-size: 25px;
+    color:rgb(235, 97, 51);
+    padding-left: 40px;
+
+}
+
+
+.signText p{
+    padding-top: 10px;
+    color:cornsilk;
+font-family:cursive;
+padding-left: 50px;
+
+
+}
+.signText span{
+color: darkorange;
+}
+
+.signForm{
+padding-right: 50px;
+
+}
+.signForm input{
+    padding: 15px;
+    font-size: 21px;
+    text-align: center;
+    font-family: cursive;
+    border: none;
+    border-radius: 10px;
+    width: 410px;
+    cursor: pointer;
+}
+.signForm button{
+    padding: 15px;
+    font-size: 21px;
+    border: none;
+    border-radius: 10px;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    
+    color:aqua;
+    background-color: transparent;
+    transition: 0.3s ease-out;
+    border: 2px solid darkred;
+    cursor: pointer;
+}
+.signForm button:hover{
+    color: darkred;
+    border: 2px solid aqua;
+    box-shadow: 0 0 10px aqua;
+
+}
+
+footer{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    
+    margin-top: 80px;
+    margin-left: 50px;
+    margin-right: 50px;
+}
+
+
+.col1{
+    display: flex;
+   align-items: flex-start;
+    flex-direction: column;
+}
+
+footer #myshop{
+    height: 130px;
+    width: 140px;
+    
+}
+
+footer h4{
+    font-size: 16px;
+    font-family:sans-serif;
+    color: darkblue;
+}
+
+strong{
+    font-size: 15px;
+    font-family: cursive;
+
+}
+footer p{
+    font-size: 15px;
+    font-family: cursive;
+
+}
+
+footer a{
+    font-size: 15px;
+    font-family: cursive;
+    text-decoration: none;
+    color:black;
+    padding-top: 20px;
+
+}
+
+footer #h4{
+    margin-top: 60px;
+}
+
+.follow .icon i{
+    padding-right: 7px;
+    cursor: pointer;
+   
+}
+
+.col2 p{
+    padding-top: 20px;
+
+
+}
+
+.row img{
+
+    margin-bottom: 20px
+    
+}
+ 
+
+.col2 .p{
+   margin-top: 20px;
+}
+
+footer a:hover{
+    color:blue;
+}
+
+.follow i:hover{
+    color: darkred;
+}
+
+.copyright{
+    width: 100%;
+    text-align: center;
+}
+
+/* make responsive website */
+
+/*@media(){
+
+}*/

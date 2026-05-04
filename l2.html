@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=Poppins:ital,wght@@,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1, 900&display=swap');
+    @import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css');
+
+    * {
+      margin: 0%;
+      padding: 0%;
+    }
+
+    body {
+      background: radial-gradient(circle, rgba(11, 64, 177, 1) 0%, rgba(7, 30, 78, 1) 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+
+
+    }
+
+    :root {
+      --red: #fa0000;
+      --green: #009a2a;
+      --yellow: #fee800;
+      --blue: #00acff;
+    }
+
+    .ludoContainer {
+      height: 550px;
+      width: 550px;
+      background-color: white;
+      margin-top: 5%;
+
+
+
+
+    }
+
+    #ludoBoard {
+      border: 1px solid;
+      height: 550px;
+      width: 550px;
+      display: grid;
+      grid-template-columns: 210px 130px 210px;
+      grid-template-rows: 210px 130px 210px;
+
+
+
+
+    }
+
+
+
+    /* Board */
+
+    #red-Board {
+
+      background-color: var(--red);
+    }
+
+    #yellow-Board {
+
+      background-color: var(--yellow);
+    }
+
+    #blue-Board {
+
+      background-color: var(--blue);
+    }
+
+    #green-Board {
+
+      background-color: var(--green);
+    }
+
+
+
+
+    .verticalPath {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      grid-template-rows: repeat(6, 1fr);
+    }
+
+    .horizontalPath {
+      display: grid;
+      grid-template-columns: repeat(6, 1fr);
+      grid-template-rows: repeat(3, 1fr);
+    }
+
+    .ludoBox {
+      border: 1px solid #11111142;
+      display: grid;
+
+    }
+
+    .board div {
+      height: 70%;
+      width: 70%;
+      background: white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin: 28px;
+      grid-template-columns: 1fr 1fr;
+      grid-template-rows: 1fr 1fr;
+      flex-wrap: wrap;
+
+
+    }
+
+    .board div span {
+      width: 30%;
+      height: 30%;
+      border-radius: 50%;
+      position: relative;
+      margin: 10px;
+
+
+
+
+    }
+
+    #yellow-Board div span {
+      background: var(--yellow);
+    }
+
+    #blue-Board div span {
+      background: var(--blue);
+    }
+
+    #red-Board div span {
+      background: var(--red);
+    }
+
+    #green-Board div span {
+      background: var(--green);
+    }
+
+    .board div span i {
+
+      font-size: 45px;
+      text-shadow: 0px 5px 0px white;
+      margin-left: 5px;
+
+
+    }
+
+    .board.piece {
+      position: absolute;
+      -webkit-text-stroke-width: 6px;
+      -webkit-text-stroke-color: rgb(255, 255, 255);
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -90%);
+      font-size: 2.3rem;
+      z-index: 100;
+
+    }
+    img{
+      background-color: #043751;
+    }
+
+
+    .board .active {
+      animation: animateBoard .8s linear infinite;
+    }
+
+    @keyframes animateBoard {
+      0% {
+        filter: brightness(1.4);
+      }
+
+      50% {
+        filter: brightness(1);
+      }
+
+      100% {
+        filter: brightness(1.4);
+      }
+    }
+
+    .red-piece {
+      color: var(--red)
+    }
+
+    .green-piece {
+      color: var(--green);
+    }
+
+    .yellow-piece {
+      color: var(--yellow);
+    }
+
+    .blue-piece {
+      color: var(--blue);
+      z-index: 100;
+    }
+
+    @keyframes animateMyI {
+      0% {
+        transform: scale(1.1) translate(0, -40%);
+      }
+
+      100% {
+        transform: scale(1) translate(0, -40%);
+      }
+    }
+
+    .ludoBox .fa-location-pin:nth-child(2) {
+      transform: translate(10px, -40px);
+    }
+
+    .ludoBox .fa-location-pin:nth-child(3) {
+      transform: translate(-10px, -40px);
+    }
+
+    .ludoBox .fa-location-pin:nth-child(4) {
+      transform: translate(0px, -40px) scale(0.8);
+    }
+
+    .redLudoBox {
+      background: var(--red);
+    }
+
+    .greenLudoBox {
+      background: var(--green);
+    }
+
+    .yellowLudoBox {
+      background: var(--yellow);
+    }
+
+    .blueLudoBox {
+      background: var(--blue);
+    }
+  </style>
+</head>
+
+<body>
+  <div class="ludoContainer">
+    <div id="ludoBoard">
+      <section id="red-Board" class="board">
+        <div>
+          <span><i class="fa-solid fa-location-pin piece red-piece"></i></span>
+          <span><i class="fa-solid fa-location-pin piece red-piece"></i></span>
+          <span><i class="fa-solid fa-location-pin piece red-piece"></i></span>
+          <span><i class="fa-solid fa-location-pin piece red-piece"></i></span>
+        </div>
+
+      </section>
+      <section id="green-Path" class="verticalPath">
+        <div class="ludoBox" id="r11"></div>
+        <div class="ludoBox" id="r12"></div>
+        <div class="ludoBox" id="r13"></div>
+        <div class="ludoBox" id="r10"></div>
+        <div class="ludoBox greenLudoBox" id="gh1"></div>
+        <div class="ludoBox greenLudoBox" id="g1"></div>
+        <div class="ludoBox" id="r9"></div>
+        <div class="ludoBox greenLudoBox" id="gh2"></div>
+        <div class="ludoBox" id="g2"></div>
+        <div class="ludoBox" id="r8"></div>
+        <div class="ludoBox greenLudoBox" id="gh3"></div>
+        <div class="ludoBox" id="g3"></div>
+        <div class="ludoBox" id="r7"></div>
+        <div class="ludoBox greenLudoBox" id="gh4"></div>
+        <div class="ludoBox" id="g4"></div>
+        <div class="ludoBox" id="r6"></div>
+        <div class="ludoBox greenLudoBox" id="gh5"></div>
+        <div class="ludoBox" id="g5"></div>
+      </section>
+      <section id="green-Board" class="board">
+        <div>
+          <span><i class="fa-solid fa-location-pin piece green-piece"></i></span>
+          <span><i class="fa-solid fa-location-pin piece green-piece"></i></span>
+          <span><i class="fa-solid fa-location-pin piece green-piece"></i></span>
+          <span><i class="fa-solid fa-location-pin piece green-piece"></i></span>
+        </div>
+      </section>
+      <section id="red-Path" class="horizontalPath">
+        <div class="ludoBox" id="b13"></div>
+        <div class="ludoBox redLudoBox" id="r1"></div>
+        <div class="ludoBox" id="r2"></div>
+        <div class="ludoBox" id="r3"></div>
+        <div class="ludoBox" id="r4"></div>
+        <div class="ludoBox" id="r5"></div>
+        <div class="ludoBox" id="b12"></div>
+        <div class="ludoBox redLudoBox" id="rh5"></div>
+        <div class="ludoBox redLudoBox" id="rh4"></div>
+        <div class="ludoBox redLudoBox" id="rh3"></div>
+        <div class="ludoBox redLudoBox" id="rh2"></div>
+        <div class="ludoBox redLudoBox" id="rh1"></div>
+        <div class="ludoBox" id="b11"></div>
+        <div class="ludoBox" id="b10"></div>
+        <div class="ludoBox" id="b9"></div>
+        <div class="ludoBox" id="b8"></div>
+        <div class="ludoBox" id="b7"></div>
+        <div class="ludoBox" id="b6"></div>
+      </section>
+      <section id="win-Zone">
+
+      </section>
+      <section id="yellow-Path" class="horizontalPath">
+        <div class="ludoBox" id="g6"></div>
+        <div class="ludoBox" id="g7"></div>
+        <div class="ludoBox" id="g8"></div>
+        <div class="ludoBox" id="g9"></div>
+        <div class="ludoBox" id="g10"></div>
+        <div class="ludoBox" id="g11"></div>
+        <div class="ludoBox yellowLudoBox" id="yh5"></div>
+        <div class="ludoBox yellowLudoBox" id="yh4"></div>
+        <div class="ludoBox yellowLudoBox" id="yh3"></div>
+        <div class="ludoBox yellowLudoBox" id="yh2"></div>
+        <div class="ludoBox yellowLudoBox" id="yh1"></div>
+        <div class="ludoBox" id="g12"></div>
+        <div class="ludoBox" id="y5"></div>
+        <div class="ludoBox" id="y4"></div>
+        <div class="ludoBox" id="y3"></div>
+        <div class="ludoBox" id="y2"></div>
+        <div class="ludoBox yellowLudoBox" id="y1"></div>
+        <div class="ludoBox" id="g13"></div>
+      </section>
+      <section id="blue-Board" class="board">
+        <div>
+          <span><i class="fa-solid fa-location-pin piece blue-piece"></i></span>
+          <span><i class="fa-solid fa-location-pin piece blue-piece"></i></span>
+          <span><i class="fa-solid fa-location-pin piece blue-piece"></i></span>
+          <span><i class="fa-solid fa-location-pin piece blue-piece"></i></span>
+        </div>
+      </section>
+      <section id="blue-Path" class="verticalPath">
+        <div class="ludoBox" id="b5"></div>
+        <div class="ludoBox blueLudoBox" id="bh5"></div>
+        <div class="ludoBox" id="y6"></div>
+        <div class="ludoBox" id="b4"></div>
+        <div class="ludoBox blueLudoBox" id="bh4"></div>
+        <div class="ludoBox" id="y7"></div>
+        <div class="ludoBox" id="b3"></div>
+        <div class="ludoBox blueLudoBox" id="bh3"></div>
+        <div class="ludoBox" id="y8"></div>
+        <div class="ludoBox" id="b2"></div>
+        <div class="ludoBox blueLudoBox" id="bh"></div>
+        <div class="ludoBox" id="y9"></div>
+        <div class="ludoBox blueLudoBox" id="b1"></div>
+        <div class="ludoBox blueLudoBox" id="bh1"></div>
+        <div class="ludoBox" id="y10"></div>
+        <div class="ludoBox" id="y13"></div>
+        <div class="ludoBox" id="y12"></div>
+        <div class="ludoBox" id="y11"></div>
+      </section>
+      <section id="yellow-Board" class="board">
+        <div>
+                    <span><i class="fa-solid fa-location-pin piece yellow-piece"></i></span>
+                    <span><i class="fa-solid fa-location-pin piece yellow-piece"></i></span>
+                    <span><i class="fa-solid fa-location-pin piece yellow-piece"></i></span>
+                    <span><i class="fa-solid fa-location-pin piece yellow-piece"></i></span>
+                </div>
+      </section>
+    </div>
+
+    <div class="rollingDice">
+      <h2>Roll Dice :</h2>
+      <img src="Ludo dice.jpeg" alt="Ludo">
+      <button id="rollDiceButton">ROLL</button>
+    </div>
+  </div>
+  <script src="Ludo.js"></script>
+</body>
+
+</html>
